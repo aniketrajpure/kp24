@@ -1,0 +1,85 @@
+<!-- VISUAL DIRECTION: SIMPLE, SERENE, PHOTOGRAPHY-FIRST INTERIOR LOOKBOOK -->
+
+<!-- Clean Solid Backdrop Behind Fixed Top Navbar (Eliminates Translucent Overlap) -->
+<div class="h-[72px] sm:h-[76px] bg-[#121210]"></div>
+
+<!-- 1. CALM MINIMALIST HEADER & EFFORTLESS FILTER PILLS -->
+<section class="pt-12 sm:pt-16 lg:pt-20 pb-16 sm:pb-24 bg-[#FCFBF8] text-[#221E18] min-h-screen">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Simple Centered Editorial Intro -->
+    <div class="max-w-2xl mx-auto text-center">
+      <p class="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#9E7B42]">
+        Visual Direction
+      </p>
+
+      <h1 class="mt-3 font-serif text-3xl sm:text-5xl font-bold tracking-tight text-[#221E18] leading-[1.12]">
+        Curated Interior Spaces
+      </h1>
+
+      <p class="mt-3.5 text-sm sm:text-base text-[#625A4E] leading-relaxed">
+        A calm, sunlit lookbook of bespoke villas, clinics, chambers, hotels, and workspaces crafted by KP24 Interior.
+      </p>
+    </div>
+
+    <!-- Simple Pill Filter Bar (Scrollable on Mobile, Centered on Tablet/Desktop) -->
+    <div class="mt-8 sm:mt-10 mb-10 sm:mb-14 flex items-center sm:justify-center gap-2 overflow-x-auto pb-2 sm:pb-0 sm:flex-wrap no-scrollbar">
+      <button *ngFor="let tab of filterTabs"
+              type="button"
+              (click)="setCategory(tab.id)"
+              [ngClass]="{
+                'bg-[#221E18] text-[#FAF6ED] border-[#221E18] shadow-xs': activeCategory() === tab.id,
+                'bg-[#F4EFE6] text-[#574E42] border-transparent hover:bg-[#EBE3D5] hover:text-[#221E18]': activeCategory() !== tab.id
+              }"
+              class="px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs font-medium tracking-wide border transition-all duration-200 whitespace-nowrap cursor-pointer">
+        {{ tab.label }}
+      </button>
+    </div>
+
+    <!-- 2. PURE PHOTOGRAPHY-FIRST GALLERY GRID -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-10 sm:gap-x-8 sm:gap-y-12">
+      <article *ngFor="let item of filteredProjects()"
+               (click)="openLightbox(item)"
+               class="group cursor-pointer flex flex-col">
+
+        <!-- Clean Uncluttered Sunlit Photograph -->
+        <div class="relative aspect-[4/3] w-full overflow-hidden rounded-md bg-[#EDE6D9] shadow-[0_10px_28px_-14px_rgba(34,30,24,0.14)] group-hover:shadow-[0_22px_42px_-16px_rgba(34,30,24,0.22)] transition-all duration-500">
+          <img [src]="item.imageUrl"
+               [alt]="item.title"
+               loading="lazy"
+               class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" />
+        </div>
+
+        <!-- Minimal Two-Line Caption -->
+        <div class="pt-4 px-0.5 flex items-start justify-between gap-3">
+          <div class="min-w-0">
+            <p class="text-[11px] font-medium uppercase tracking-[0.15em] text-[#9E7B42] truncate">
+              {{ item.category }} &middot; {{ item.locationSpec }}
+            </p>
+            <h2 class="mt-1 font-serif text-lg sm:text-[21px] font-semibold text-[#221E18] group-hover:text-[#8A6830] transition-colors leading-snug">
+              {{ item.title }}
+            </h2>
+          </div>
+
+          <span class="mt-1 w-8 h-8 rounded-full border border-[#E2D8C6] bg-white text-[#7D6233] flex items-center justify-center shrink-0 group-hover:bg-[#221E18] group-hover:border-[#221E18] group-hover:text-[#FAF6ED] transition-all duration-300"
+                aria-hidden="true">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M7 17L17 7M17 7H9M17 7V15" />
+            </svg>
+          </span>
+        </div>
+
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- Clean Lightbox Modal for Space Preview -->
+<app-lightbox-modal [item]="selectedItem()" (close)="closeLightbox()"></app-lightbox-modal>
+
+<!-- Bottom Consultation CTA -->
+<app-consultation-cta
+  title="Inspired by one of these spaces?"
+  subtitle="Book a relaxed one-on-one design conversation with Satish to plan your interior.">
+</app-consultation-cta>

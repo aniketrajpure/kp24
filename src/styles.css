@@ -1,1 +1,220 @@
-/* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #121210;
+  --color-obsidian-deep: #0B0B09;
+  --color-charcoal-warm: #1D1D19;
+  --color-charcoal-card: #181814;
+  --color-gold-champagne: #C6A66B;
+  --color-ivory: #F7F4ED;
+  --color-warm-white: #FCFBF8;
+  --color-stone-grey: #8A877F;
+  --color-muted-bronze: #927A55;
+
+  --color-gold-light: #FDF3D6;
+  --color-gold-warm: #E6B84A;
+  --color-gold-primary: #D4AF37;
+  --color-gold-rich: #C89626;
+  --color-gold-amber: #B88117;
+  --color-gold-dark: #8C600B;
+
+  --color-cream-bg: #FAF6ED;
+  --color-cream-card: #FFFFFF;
+  --color-charcoal-dark: #121210;
+  --color-forest-deep: #08261E;
+
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Base Smoothness & Selection */
+html {
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: #C6A66B;
+  color: #121210;
+}
+
+/* Custom Architectural Luxury Utility Classes */
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFF6D6 0%, #F5C542 35%, #D4AF37 70%, #A8761A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Signature Brand Wordmark Typography & Champagne Brass Finish */
+.brand-lining-nums {
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
+}
+
+.brand-champagne-text {
+  background: linear-gradient(125deg, #FFF7DF 0%, #E8CA82 42%, #C6A66B 78%, #A98647 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #FAD77B 0%, #E6B84A 50%, #C89626 100%);
+}
+
+.gold-gradient-bg-subtle {
+  background: linear-gradient(135deg, rgba(230, 184, 74, 0.12) 0%, rgba(200, 150, 38, 0.04) 100%);
+}
+
+.gold-border {
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.gold-border-glow {
+  border: 1px solid rgba(230, 184, 74, 0.35);
+  box-shadow: 0 4px 24px rgba(212, 175, 55, 0.12);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gold-border-glow:hover {
+  border-color: rgba(245, 197, 66, 0.7);
+  box-shadow: 0 8px 32px rgba(212, 175, 55, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Glassmorphism Luxury Cards */
+.glass-luxury {
+  background: rgba(23, 23, 20, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(198, 166, 107, 0.22);
+}
+
+.glass-luxury-subtle {
+  background: rgba(25, 25, 22, 0.55);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(198, 166, 107, 0.15);
+}
+
+/* Ambient Pointer Glow (Desktop Only) */
+.ambient-pointer-glow {
+  position: fixed;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(198, 166, 107, 0.08) 0%, rgba(212, 175, 55, 0.03) 40%, transparent 70%);
+  pointer-events: none;
+  z-index: 9998;
+  mix-blend-mode: screen;
+  transform: translate(-50%, -50%);
+  transition: transform 0.08s cubic-bezier(0.2, 0, 0.1, 1), opacity 0.3s ease;
+  will-change: transform;
+}
+
+/* Smooth Interactive Card Lift & Shimmer */
+.luxury-card-hover {
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.luxury-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7), 0 0 25px rgba(198, 166, 107, 0.18);
+  border-color: rgba(198, 166, 107, 0.6);
+}
+
+/* Subtle Mega Menu Animation */
+@keyframes megaDropdownSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-mega-menu {
+  animation: megaDropdownSlide 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom Scrollbar for Luxury Aesthetics */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0B09;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C6A66B;
+  border-radius: 999px;
+  transition: background 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F5C542;
+}
+
+/* Modal Smooth Animations */
+@keyframes modalBackdropFade {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes modalContentPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.96) translateY(14px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-modal-backdrop {
+  animation: modalBackdropFade 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-modal-card {
+  animation: modalContentPop 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Subtle Shimmer for High-End Badges */
+@keyframes goldPulse {
+
+  0%,
+  100% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+.animate-gold-pulse {
+  animation: goldPulse 2.8s ease-in-out infinite;
+}

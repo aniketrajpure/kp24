@@ -1,0 +1,282 @@
+<!-- Private Studio Consultation Modal — Split Architectural Luxury Concierge (Responsive Mobile, Tablet & Desktop) -->
+<div *ngIf="consultationService.isModalOpen()"
+  class="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-[#14120F]/72 backdrop-blur-md animate-modal-backdrop"
+  role="dialog" aria-modal="true" aria-labelledby="consultation-modal-title">
+
+  <div (click)="onBackdropClick($event)" class="min-h-full w-full flex items-center justify-center p-3 sm:p-6">
+
+    <div (click)="$event.stopPropagation()"
+      class="relative w-full max-w-[840px] bg-[#FCFBF8] border border-[#D8C8AA] rounded-lg shadow-[0_36px_96px_-20px_rgba(10,8,6,0.68)] overflow-hidden text-[#221E18] animate-modal-card">
+
+      <!-- Subtle Brushed Champagne Top Hairline -->
+      <div class="h-[2px] w-full bg-gradient-to-r from-transparent via-[#C6A66B] to-transparent"></div>
+
+      <!-- Unified Close Button (Anchored Cleanly Inside Card Top-Right on Mobile, Tablet & Desktop) -->
+      <button (click)="close()" type="button"
+        class="absolute top-3.5 right-3.5 sm:top-4 sm:right-4 z-30 w-9 h-9 rounded-full bg-[#16130F]/75 md:bg-[#F6F1E7] backdrop-blur-md border border-[#D9BC82]/45 md:border-[#E2D7C3] text-[#F5DFA9] md:text-[#5C5346] hover:bg-[#1E1A15] hover:border-[#C6A66B] hover:text-[#F5DFA9] flex items-center justify-center shadow-xs transition-all cursor-pointer"
+        aria-label="Close">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- =================================================================== -->
+      <!-- CONFIRMATION STATE                                                  -->
+      <!-- =================================================================== -->
+      <div *ngIf="submissionResult() as res"
+        class="p-8 sm:p-12 text-center bg-[radial-gradient(ellipse_at_top,#F6F0E4_0%,#FCFBF8_70%)]">
+        <div
+          class="w-14 h-14 rounded-full bg-[#1E1A15] border border-[#C6A66B]/60 text-[#F2D598] mx-auto flex items-center justify-center shadow-md">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+          </svg>
+        </div>
+
+        <p class="mt-5 text-[10.5px] font-semibold uppercase tracking-[0.26em] text-[#9A7638]">
+          Private Brief Registered &bull; {{ res.enquiryId }}
+        </p>
+
+        <h4 class="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#221E18]">
+          Thank you for <span class="italic font-serif text-[#9A7638]">reaching out.</span>
+        </h4>
+
+        <p *ngIf="res.emailDelivered" class="mt-2.5 text-sm text-[#5E564A] max-w-md mx-auto leading-relaxed">
+          Your project brief has been emailed directly to <strong class="font-medium text-[#221E18]">Satish</strong>,
+          who will call you back personally. You may also connect immediately on WhatsApp below.
+        </p>
+
+        <p *ngIf="!res.emailDelivered" class="mt-2.5 text-sm text-[#5E564A] max-w-md mx-auto leading-relaxed">
+          Your request has been logged for <strong class="font-medium text-[#221E18]">Satish</strong>. For immediate
+          priority coordination, you may also send your pre-filled brief directly on WhatsApp below.
+        </p>
+
+        <!-- Shown Only Until Web3Forms Access Key Is Added -->
+        <div *ngIf="!res.emailConfigured"
+          class="mt-5 p-3.5 rounded-sm bg-[#FFF8EB] border border-[#DFC184] text-left max-w-md mx-auto">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#8C641E]">
+            Setup Step Pending: Web3Forms Access Key
+          </p>
+          <p class="mt-1 text-xs text-[#5E523E] leading-relaxed">
+            Open <a href="https://web3forms.com" target="_blank" rel="noopener"
+              class="underline font-semibold text-[#6F4E15]">web3forms.com</a>, enter
+            <strong>kp24interiorpune&#64;gmail.com</strong>, click <strong>Create Access Key</strong>, and paste that key
+            into <code>email.config.ts</code>.
+          </p>
+        </div>
+
+        <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto">
+          <a [href]="res.whatsappUrl" target="_blank" rel="noopener"
+            class="w-full sm:w-auto flex-1 py-3.5 px-6 rounded-sm bg-[#1E1A15] hover:bg-[#2C261F] border border-[#C6A66B]/55 text-[#F5DFA9] text-xs font-semibold uppercase tracking-[0.18em] text-center transition-all">
+            Send Brief on WhatsApp &rarr;
+          </a>
+          <button type="button" (click)="close()"
+            class="w-full sm:w-auto py-3.5 px-6 rounded-sm border border-[#DDD2BE] bg-white hover:bg-[#F5F0E6] text-xs font-semibold uppercase tracking-[0.16em] text-[#4E463B] transition-colors cursor-pointer">
+            Close
+          </button>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- SPLIT ARCHITECTURAL FORM STATE                                      -->
+      <!-- =================================================================== -->
+      <div *ngIf="!submissionResult()" class="grid grid-cols-1 md:grid-cols-12">
+
+        <!-- Left Column: Dynamic Live Sector Showcase & Studio Crest -->
+        <div
+          class="md:col-span-5 relative min-h-[148px] sm:min-h-[180px] md:min-h-[520px] bg-[#1A1713] text-[#FAF6ED] p-5 sm:p-7 flex flex-col justify-between overflow-hidden">
+          <!-- Dynamic Sunlit Photograph Matching Selected Pill -->
+          <img [src]="activeSpacePreview.previewImg" [alt]="activeSpacePreview.caption"
+            class="absolute inset-0 w-full h-full object-cover object-center transition-all duration-700 ease-out scale-[1.02]" />
+
+          <!-- Warm Luxury Architectural Gradient -->
+          <div class="absolute inset-0 bg-gradient-to-b from-[#15120E]/75 via-[#15120E]/28 to-[#15120E]/92"></div>
+
+          <!-- Top Crest & Active Sector Pill -->
+          <div class="relative z-10 flex items-center justify-between gap-2 pr-10 md:pr-0">
+            <!-- Premium Brand Logo (Compact Modal Scale) -->
+            <div class="inline-flex items-center gap-3 py-0.5 flex-shrink-0 select-none">
+              <span class="font-serif brand-lining-nums
+                           text-[22px] sm:text-[24px]
+                           font-medium tracking-[0.045em]
+                           leading-none text-[#D8B467]
+                           drop-shadow-[0_1px_8px_rgba(0,0,0,0.6)]
+                           whitespace-nowrap">
+                Kp24
+              </span>
+
+              <span class="relative h-6 w-px bg-[#D8B467]/80 flex-shrink-0" aria-hidden="true">
+                <span class="absolute -top-0.5 -left-px h-1 w-[3px] rounded-full bg-[#D8B467]/85"></span>
+                <span class="absolute -bottom-0.5 -left-px h-1 w-[3px] rounded-full bg-[#D8B467]/85"></span>
+              </span>
+
+              <span class="font-sans
+                           text-[10.5px] sm:text-[11px]
+                           font-medium tracking-[0.28em]
+                           leading-none uppercase
+                           text-[#FCFBF8]
+                           drop-shadow-[0_1px_6px_rgba(0,0,0,0.6)]
+                           whitespace-nowrap">
+                Interior
+              </span>
+            </div>
+
+            <span
+              class="px-2.5 py-1 rounded-full bg-[#16130F]/75 backdrop-blur-md border border-[#D9BC82]/40 text-[9.5px] font-semibold uppercase tracking-[0.18em] text-[#F2D598]">
+              {{ activeSpacePreview.label }}
+            </span>
+          </div>
+
+          <!-- Bottom Studio Promise & Direct Line -->
+          <div class="relative z-10 pt-6 md:pt-0">
+            <p class="hidden md:block text-[10px] font-mono uppercase tracking-[0.22em] text-[#E6C98F] mb-2">
+              {{ activeSpacePreview.caption }}
+            </p>
+            <p class="font-serif italic text-base sm:text-lg md:text-[21px] text-white leading-snug">
+              &ldquo;One point of contact from first sketch to white-glove handover.&rdquo;
+            </p>
+
+            <div
+              class="hidden md:flex items-center justify-between pt-4 mt-4 border-t border-white/15 text-[11px] text-[#E6DDD0]">
+              <span>Satish &bull; Principal Designer</span>
+              <span class="font-mono text-[#F2D598]">+91 73789 25666</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Tailored Atelier Consultation Form -->
+        <div class="md:col-span-7 p-5 sm:p-7 md:p-8 bg-[#FCFBF8] relative flex flex-col justify-between">
+
+          <!-- Refined Editorial Header -->
+          <div class="md:pr-9">
+            <div class="inline-flex items-center gap-2.5">
+              <span class="w-5 h-px bg-[#C6A66B]"></span>
+              <span class="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#9A7638]">
+                Private Consultation
+              </span>
+            </div>
+
+            <h3 id="consultation-modal-title"
+              class="mt-1.5 font-serif text-2xl sm:text-[28px] font-bold tracking-tight text-[#221E18] leading-tight">
+              Tell us about <span class="italic font-serif text-[#9A7638]">your space.</span>
+            </h3>
+
+            <p class="mt-1 text-xs sm:text-[13px] text-[#665E52] leading-relaxed">
+              Select your space and share your contact details for a personal callback from Satish.
+            </p>
+          </div>
+
+          <form (ngSubmit)="onSubmit()" class="mt-5 space-y-4">
+
+            <!-- Hidden Anti-Spam Honeypot for Web3Forms -->
+            <input type="text" name="botcheck" tabindex="-1" autocomplete="off" [value]="botcheck()"
+              (input)="botcheck.set($any($event.target).value)" class="hidden" aria-hidden="true" />
+
+            <!-- General Error -->
+            <div *ngIf="formErrors()['general']"
+              class="p-3 bg-rose-50 border border-rose-200 rounded-sm text-rose-700 text-xs">
+              {{ formErrors()['general'] }}
+            </div>
+
+            <!-- 1. Tactile Champagne-Trimmed Space Pills -->
+            <div>
+              <label class="block text-[10.5px] font-semibold uppercase tracking-[0.16em] text-[#6B5F4E] mb-2">
+                Select Space Type
+              </label>
+              <div class="flex flex-wrap gap-1.5">
+                <button *ngFor="let st of spaceTypes" type="button" (click)="selectSpace(st.value)" [ngClass]="{
+                          'bg-[#1E1A15] text-[#F5DFA9] border-[#C6A66B] shadow-[0_4px_12px_rgba(30,26,21,0.16)]': isSpaceSelected(st.value),
+                          'bg-[#F5F0E6] text-[#544B3E] border-[#E4DAC7] hover:border-[#C6A66B] hover:bg-white hover:text-[#221E18]': !isSpaceSelected(st.value)
+                        }"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border transition-all duration-200 cursor-pointer">
+                  <span *ngIf="isSpaceSelected(st.value)" class="w-1.5 h-1.5 rounded-full bg-[#E5C483]"></span>
+                  <span>{{ st.label }}</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- 2. Name & Phone -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div>
+                <label class="block text-[10.5px] font-semibold uppercase tracking-[0.16em] text-[#6B5F4E] mb-1.5">
+                  Your Name
+                </label>
+                <input type="text" autocomplete="name" [value]="fullName()"
+                  (input)="fullName.set($any($event.target).value)" placeholder="e.g. Rajesh Sharma"
+                  class="w-full px-3.5 py-2.5 bg-white border border-[#DFD5C3] focus:border-[#B8924E] focus:ring-2 focus:ring-[#C6A66B]/18 rounded-sm text-base sm:text-sm text-[#221E18] placeholder-[#A89F91] focus:outline-none transition-all" />
+                <span *ngIf="formErrors()['fullName']" class="text-[11px] text-rose-600 mt-1 block">
+                  {{ formErrors()['fullName'] }}
+                </span>
+              </div>
+
+              <div>
+                <label class="block text-[10.5px] font-semibold uppercase tracking-[0.16em] text-[#6B5F4E] mb-1.5">
+                  Phone / WhatsApp
+                </label>
+                <input type="tel" inputmode="tel" autocomplete="tel" [value]="phone()"
+                  (input)="phone.set($any($event.target).value)" placeholder="+91 98765 43210"
+                  class="w-full px-3.5 py-2.5 bg-white border border-[#DFD5C3] focus:border-[#B8924E] focus:ring-2 focus:ring-[#C6A66B]/18 rounded-sm text-base sm:text-sm text-[#221E18] placeholder-[#A89F91] focus:outline-none transition-all" />
+                <span *ngIf="formErrors()['phone']" class="text-[11px] text-rose-600 mt-1 block">
+                  {{ formErrors()['phone'] }}
+                </span>
+              </div>
+            </div>
+
+            <!-- 3. City & Optional Brief -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div>
+                <label class="block text-[10.5px] font-semibold uppercase tracking-[0.16em] text-[#6B5F4E] mb-1.5">
+                  City / Location
+                </label>
+                <input type="text" autocomplete="address-level2" [value]="projectLocation()"
+                  (input)="projectLocation.set($any($event.target).value)" placeholder="Pune, Udgir, Mumbai..."
+                  class="w-full px-3.5 py-2.5 bg-white border border-[#DFD5C3] focus:border-[#B8924E] focus:ring-2 focus:ring-[#C6A66B]/18 rounded-sm text-base sm:text-sm text-[#221E18] placeholder-[#A89F91] focus:outline-none transition-all" />
+                <span *ngIf="formErrors()['projectLocation']" class="text-[11px] text-rose-600 mt-1 block">
+                  {{ formErrors()['projectLocation'] }}
+                </span>
+              </div>
+
+              <div>
+                <label class="block text-[10.5px] font-semibold uppercase tracking-[0.16em] text-[#6B5F4E] mb-1.5">
+                  Area or Note <span class="text-[#9E9484] font-normal normal-case tracking-normal">(optional)</span>
+                </label>
+                <input type="text" [value]="projectRequirements()"
+                  (input)="projectRequirements.set($any($event.target).value)" placeholder="e.g. 3 BHK or 1,500 sq.ft"
+                  class="w-full px-3.5 py-2.5 bg-white border border-[#DFD5C3] focus:border-[#B8924E] focus:ring-2 focus:ring-[#C6A66B]/18 rounded-sm text-base sm:text-sm text-[#221E18] placeholder-[#A89F91] focus:outline-none transition-all" />
+              </div>
+            </div>
+
+            <!-- 4. Signature Obsidian & Brushed-Gold Submit Button -->
+            <div class="pt-1">
+              <button type="submit" [disabled]="isSubmitting()"
+                class="group w-full py-3.5 px-6 rounded-sm bg-[#1C1915] hover:bg-[#2A251F] border border-[#C6A66B]/60 text-[#F5DFA9] text-xs font-semibold uppercase tracking-[0.2em] shadow-[0_12px_28px_-12px_rgba(28,25,21,0.5)] transition-all duration-300 disabled:opacity-50 flex items-center justify-center gap-2.5 cursor-pointer">
+                <span *ngIf="!isSubmitting()">Request Private Callback</span>
+                <span *ngIf="isSubmitting()">Registering Request...</span>
+                <span *ngIf="!isSubmitting()"
+                  class="transition-transform duration-300 group-hover:translate-x-1">&rarr;</span>
+              </button>
+            </div>
+
+            <!-- 5. Subtle Direct Concierge Strip -->
+            <div
+              class="pt-3 border-t border-[#ECE4D5] flex flex-wrap items-center justify-between gap-2 text-xs text-[#786F61]">
+              <span>Prefer instant WhatsApp?</span>
+              <div class="flex items-center gap-3">
+                <a href="https://wa.me/917378925666?text=Hello%20KP24%20Interior%2C%20I%20would%20love%20to%20discuss%20my%20space."
+                  target="_blank" rel="noopener"
+                  class="font-semibold text-[#7D5E2A] hover:text-[#221E18] transition-colors">
+                  Message Studio &rarr;
+                </a>
+                <span class="md:hidden text-[#D5CBB9]">&middot;</span>
+                <a href="tel:+917378925666" class="md:hidden font-medium text-[#221E18]">
+                  +91 73789 25666
+                </a>
+              </div>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
