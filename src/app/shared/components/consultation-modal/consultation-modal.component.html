@@ -11,9 +11,9 @@
       <!-- Subtle Brushed Champagne Top Hairline -->
       <div class="h-[2px] w-full bg-gradient-to-r from-transparent via-[#C6A66B] to-transparent"></div>
 
-      <!-- Unified Close Button (Anchored Cleanly Inside Card Top-Right on Mobile, Tablet & Desktop) -->
+      <!-- Unified Close Button (44px Tap Target, Always Reachable Inside Card Top-Right) -->
       <button (click)="close()" type="button"
-        class="absolute top-3.5 right-3.5 sm:top-4 sm:right-4 z-30 w-9 h-9 rounded-full bg-[#16130F]/75 md:bg-[#F6F1E7] backdrop-blur-md border border-[#D9BC82]/45 md:border-[#E2D7C3] text-[#F5DFA9] md:text-[#5C5346] hover:bg-[#1E1A15] hover:border-[#C6A66B] hover:text-[#F5DFA9] flex items-center justify-center shadow-xs transition-all cursor-pointer"
+        class="absolute top-3 right-3 sm:top-4 sm:right-4 z-30 w-10 h-10 rounded-full bg-[#16130F]/82 md:bg-[#F6F1E7] backdrop-blur-md border border-[#D9BC82]/50 md:border-[#E2D7C3] text-[#F5DFA9] md:text-[#5C5346] hover:bg-[#1E1A15] hover:border-[#C6A66B] hover:text-[#F5DFA9] flex items-center justify-center shadow-xs transition-all cursor-pointer"
         aria-label="Close">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12" />
@@ -92,7 +92,7 @@
           <div class="absolute inset-0 bg-gradient-to-b from-[#15120E]/75 via-[#15120E]/28 to-[#15120E]/92"></div>
 
           <!-- Top Crest & Active Sector Pill -->
-          <div class="relative z-10 flex items-center justify-between gap-2 pr-10 md:pr-0">
+          <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 pr-11 md:pr-0">
             <!-- Premium Brand Logo (Compact Modal Scale) -->
             <div class="inline-flex items-center gap-3 py-0.5 flex-shrink-0 select-none">
               <span class="font-serif brand-lining-nums
@@ -126,19 +126,19 @@
             </span>
           </div>
 
-          <!-- Bottom Studio Promise & Direct Line -->
-          <div class="relative z-10 pt-6 md:pt-0">
-            <p class="hidden md:block text-[10px] font-mono uppercase tracking-[0.22em] text-[#E6C98F] mb-2">
+          <!-- Bottom Studio Promise & Direct Line (100% Visible on Mobile, Tablet & Desktop) -->
+          <div class="relative z-10 pt-5 md:pt-0">
+            <p class="text-[9.5px] sm:text-[10px] font-mono uppercase tracking-[0.2em] text-[#E6C98F] mb-1.5">
               {{ activeSpacePreview.caption }}
             </p>
-            <p class="font-serif italic text-base sm:text-lg md:text-[21px] text-white leading-snug">
+            <p class="font-serif italic text-[17px] sm:text-lg md:text-[21px] text-white leading-snug">
               &ldquo;One point of contact from first sketch to white-glove handover.&rdquo;
             </p>
 
             <div
-              class="hidden md:flex items-center justify-between pt-4 mt-4 border-t border-white/15 text-[11px] text-[#E6DDD0]">
-              <span>Satish &bull; Principal Designer</span>
-              <span class="font-mono text-[#F2D598]">+91 73789 25666</span>
+              class="flex flex-wrap items-center justify-between gap-2 pt-3 mt-3 md:pt-4 md:mt-4 border-t border-white/15 text-[11px] text-[#E6DDD0]">
+              <span>Satish D. Kambale &bull; Founder</span>
+              <a href="tel:+917378925666" class="font-mono text-[#F2D598] hover:text-white transition-colors">+91 73789 25666</a>
             </div>
           </div>
         </div>
@@ -263,11 +263,11 @@
               <div class="flex items-center gap-3">
                 <a href="https://wa.me/917378925666?text=Hello%20KP24%20Interior%2C%20I%20would%20love%20to%20discuss%20my%20space."
                   target="_blank" rel="noopener"
-                  class="font-semibold text-[#7D5E2A] hover:text-[#221E18] transition-colors">
+                  class="font-semibold text-[#7D5E2A] hover:text-[#221E18] transition-colors py-1">
                   Message Studio &rarr;
                 </a>
-                <span class="md:hidden text-[#D5CBB9]">&middot;</span>
-                <a href="tel:+917378925666" class="md:hidden font-medium text-[#221E18]">
+                <span class="text-[#D5CBB9]">&middot;</span>
+                <a href="tel:+917378925666" class="font-mono font-medium text-[#221E18] hover:text-[#7D5E2A] transition-colors py-1">
                   +91 73789 25666
                 </a>
               </div>

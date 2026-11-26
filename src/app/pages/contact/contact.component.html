@@ -1,7 +1,7 @@
 <!-- CONTACT KP24 INTERIOR — CALM, EFFORTLESS & RESPONSIVE PRIVATE STUDIO CONSULTATION -->
 
 <!-- Crisp Dark Backdrop Behind Fixed Top Navbar -->
-<div class="h-[72px] sm:h-[76px] bg-[#121210]"></div>
+<div class="h-[64px] sm:h-[76px] bg-[#121210]"></div>
 
 <section class="py-10 sm:py-16 lg:py-24 bg-[#FCFBF8] text-[#221E18] min-h-[calc(100vh-76px)] flex items-center">
   <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -62,25 +62,25 @@
         <div class="bg-[#FCFBF8] border border-[#D8C8AA] rounded-lg shadow-[0_26px_64px_-22px_rgba(34,30,24,0.2)] overflow-hidden">
           <div class="h-[2px] w-full bg-gradient-to-r from-transparent via-[#C6A66B] to-transparent"></div>
 
-          <!-- Top Framed Live Sector Banner -->
-          <div class="relative h-40 sm:h-48 bg-[#1A1713] overflow-hidden p-5 sm:p-6 flex items-end justify-between">
+          <!-- Top Framed Live Sector Banner (100% Visible on Mobile, Tablet & Desktop) -->
+          <div class="relative min-h-[168px] sm:h-48 bg-[#1A1713] overflow-hidden p-4 sm:p-6 flex flex-col justify-between sm:flex-row sm:items-end">
             <img [src]="activeSpacePreview.previewImg"
                  [alt]="activeSpacePreview.caption"
                  class="absolute inset-0 w-full h-full object-cover object-center transition-all duration-700" />
-            <div class="absolute inset-0 bg-gradient-to-t from-[#15120E]/88 via-[#15120E]/32 to-[#15120E]/20"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#15120E]/90 via-[#15120E]/38 to-[#15120E]/25"></div>
 
-            <div class="relative z-10">
-              <p class="text-[10px] font-mono uppercase tracking-[0.22em] text-[#E6C98F]">
+            <span class="relative z-10 self-end sm:order-2 px-3 py-1 rounded-full bg-[#16130F]/82 backdrop-blur-md border border-[#D9BC82]/45 text-[9.5px] sm:text-[10px] font-semibold uppercase tracking-[0.18em] text-[#F2D598]">
+              {{ activeSpacePreview.label }}
+            </span>
+
+            <div class="relative z-10 sm:order-1 pt-4 sm:pt-0">
+              <p class="text-[9.5px] sm:text-[10px] font-mono uppercase tracking-[0.2em] text-[#E6C98F]">
                 {{ activeSpacePreview.caption }}
               </p>
               <h2 class="mt-0.5 font-serif text-2xl sm:text-[28px] font-bold text-white leading-tight">
                 Tell us about <span class="italic font-serif text-[#F2D598]">your space.</span>
               </h2>
             </div>
-
-            <span class="relative z-10 hidden sm:inline-block px-3 py-1 rounded-full bg-[#16130F]/80 backdrop-blur-md border border-[#D9BC82]/45 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#F2D598]">
-              {{ activeSpacePreview.label }}
-            </span>
           </div>
 
           <div class="p-5 sm:p-8">
@@ -162,7 +162,7 @@
                             'bg-[#1E1A15] text-[#F5DFA9] border-[#C6A66B] shadow-[0_4px_12px_rgba(30,26,21,0.16)]': selectedSpace() === st.value,
                             'bg-[#F5F0E6] text-[#544B3E] border-[#E4DAC7] hover:border-[#C6A66B] hover:bg-white hover:text-[#221E18]': selectedSpace() !== st.value
                           }"
-                          class="inline-flex items-center gap-1.5 px-3.5 py-2 sm:py-1.5 rounded-full text-xs font-medium border transition-all duration-200 cursor-pointer">
+                          class="min-h-[38px] inline-flex items-center gap-1.5 px-3.5 py-2 sm:py-1.5 rounded-full text-xs font-medium border transition-all duration-200 cursor-pointer">
                     <span *ngIf="selectedSpace() === st.value" class="w-1.5 h-1.5 rounded-full bg-[#E5C483]"></span>
                     <span>{{ st.label }}</span>
                   </button>
@@ -274,7 +274,7 @@
           <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#C6A66B] via-[#E5C580] to-transparent"></div>
 
           <div>
-            <div class="flex items-center justify-between gap-3 mb-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
               <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-sm bg-[#1C1813] text-[#F3D89F] font-mono text-[10px] font-semibold uppercase tracking-[0.18em]">
                 <span class="w-1.5 h-1.5 rounded-full bg-[#E5C483]"></span>
                 Main Head Branch
@@ -311,7 +311,7 @@
           <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#DFD2B8] via-[#C6A66B]/60 to-transparent"></div>
 
           <div>
-            <div class="flex items-center justify-between gap-3 mb-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
               <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-sm bg-[#F6F1E7] border border-[#DFD2BA] text-[#7D5E2A] font-mono text-[10px] font-semibold uppercase tracking-[0.18em]">
                 Regional Branch
               </span>

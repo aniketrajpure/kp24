@@ -1,12 +1,12 @@
-<footer class="bg-[#141411] text-[#FAF6ED] border-t border-[#D4AF37]/35 pt-16 pb-12 relative overflow-hidden">
+<footer class="bg-[#141411] text-[#FAF6ED] border-t border-[#D4AF37]/35 pt-12 sm:pt-16 pb-10 sm:pb-12 relative overflow-hidden">
   <!-- Subtle decorative ambient gold glow in the corner -->
   <div class="absolute bottom-0 right-0 w-96 h-96 bg-[#D4AF37]/10 rounded-full blur-3xl pointer-events-none"></div>
 
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 pb-14 border-b border-[#D4AF37]/20">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-9 sm:gap-10 lg:gap-12 pb-10 sm:pb-14 border-b border-[#D4AF37]/20">
 
       <!-- Col 1: Brand presentation -->
-      <div class="lg:col-span-2 space-y-5">
+      <div class="sm:col-span-2 lg:col-span-2 space-y-4 sm:space-y-5">
         <!-- Premium Brand Logo -->
         <a routerLink="/" aria-label="Kp24 Interior — Home" class="group relative inline-flex items-center gap-4 sm:gap-5
                   py-1.5 flex-shrink-0 focus:outline-none select-none">
@@ -65,15 +65,15 @@
           Designed for individuals whose spaces reflect their professional reputation.
         </p>
 
-        <div class="pt-2 flex flex-wrap items-center gap-3">
+        <div class="pt-1 flex flex-wrap items-center gap-3">
           <a href="https://wa.me/917378925666?text=Hello%20KP24%20Interior%2C%20I%20would%20like%20to%20discuss%20an%20interior%20design%20project."
             target="_blank" rel="noopener"
-            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-sm bg-[#1F1F18] border border-[#D4AF37]/40 text-xs text-[#FAD77B] hover:text-white hover:border-[#F5C542] transition-colors shadow-sm">
+            class="min-h-[42px] inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-[#1F1F18] border border-[#D4AF37]/40 text-xs text-[#FAD77B] hover:text-white hover:border-[#F5C542] transition-colors shadow-sm">
             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
             WhatsApp Satish
           </a>
           <a href="tel:+917378925666"
-            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-sm bg-transparent border border-[#D4AF37]/30 text-xs text-[#FAF6ED]/80 hover:text-[#F5C542] hover:border-[#F5C542] transition-colors">
+            class="min-h-[42px] inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-transparent border border-[#D4AF37]/30 text-xs text-[#FAF6ED]/80 hover:text-[#F5C542] hover:border-[#F5C542] transition-colors font-mono">
             +91 73789 25666
           </a>
         </div>
@@ -170,7 +170,7 @@
           </p> -->
           <div class="pt-2">
             <button (click)="consultationService.openModal()"
-              class="w-full py-2.5 rounded-sm bg-gradient-to-r from-[#FAD77B] to-[#E6B84A] text-[#141411] font-bold text-xs tracking-wider uppercase hover:from-[#FFF3BF] hover:to-[#FAD77B] transition-colors shadow-md">
+              class="w-full min-h-[44px] py-2.5 rounded-sm bg-gradient-to-r from-[#FAD77B] to-[#E6B84A] text-[#141411] font-bold text-xs tracking-wider uppercase hover:from-[#FFF3BF] hover:to-[#FAD77B] transition-colors shadow-md cursor-pointer">
               Book Consultation
             </button>
           </div>
@@ -179,14 +179,14 @@
     </div>
 
     <!-- Bottom Bar -->
-    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#FAF6ED]/50">
+    <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#FAF6ED]/55 text-center sm:text-left">
       <div>
         &copy; {{ currentYear }} KP24 Interior. All rights reserved.
       </div>
-      <div class="flex items-center gap-6">
-        <a routerLink="/projects" class="hover:text-[#F5C542] transition-colors">Visual Direction</a>
-        <a routerLink="/about" class="hover:text-[#F5C542] transition-colors">About</a>
-        <a routerLink="/contact" class="hover:text-[#F5C542] transition-colors">Contact</a>
+      <div class="flex flex-wrap items-center justify-center gap-5 sm:gap-6">
+        <a routerLink="/projects" class="hover:text-[#F5C542] transition-colors py-1">Visual Direction</a>
+        <a routerLink="/about" class="hover:text-[#F5C542] transition-colors py-1">About</a>
+        <a routerLink="/contact" class="hover:text-[#F5C542] transition-colors py-1">Contact</a>
       </div>
     </div>
   </div>

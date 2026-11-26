@@ -1,5 +1,5 @@
 <!-- HERO SECTION: 75% VISUAL IMPACT, MINIMAL TEXT -->
-<section class="relative min-h-[88vh] sm:min-h-[92vh] flex items-start justify-center bg-[#EAE3D7] overflow-hidden text-[#FCFBF8] pt-22 sm:pt-24 lg:pt-24 pb-36 sm:pb-52 lg:pb-56">
+<section class="relative min-h-[76vh] sm:min-h-[86vh] lg:min-h-[90vh] flex items-center sm:items-start justify-center bg-[#EAE3D7] overflow-hidden text-[#FCFBF8] pt-24 sm:pt-28 lg:pt-28 pb-16 sm:pb-32 lg:pb-48">
   <!-- Large Architectural Photography -->
   <div class="absolute inset-0 z-0">
     <img src="/images/Home/home-main-img.jpg" 
@@ -8,42 +8,42 @@
          decoding="async"
          class="w-full h-full object-cover object-[50%_38%] scale-100 transition-transform duration-1000 ease-out" />
     <!-- Whisper-light editorial scrims: preserves bright, sunlit, airy living room while keeping navbar & centered text effortlessly readable -->
-    <div class="absolute inset-0 bg-gradient-to-b from-[#14120E]/42 via-[#1F1A14]/6 to-[#191510]/12"></div>
-    <div class="absolute inset-0 bg-[radial-gradient(ellipse_60%_38%_at_50%_33%,rgba(28,23,17,0.32)_0%,rgba(28,23,17,0.11)_58%,transparent_100%)]"></div>
+    <div class="absolute inset-0 bg-gradient-to-b from-[#14120E]/52 via-[#1F1A14]/15 to-[#191510]/22 sm:from-[#14120E]/42 sm:via-[#1F1A14]/6 sm:to-[#191510]/12"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_75%_45%_at_50%_38%,rgba(28,23,17,0.38)_0%,rgba(28,23,17,0.14)_58%,transparent_100%)]"></div>
   </div>
 
   <div class="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-8 text-center flex flex-col items-center">
-    <div class="inline-flex items-center gap-2 max-w-full px-3 sm:px-4 py-1.5 rounded-full bg-[#1C1915]/80 border border-[#DFC38B]/50 backdrop-blur-md shadow-md shadow-black/10 mb-5 sm:mb-6">
+    <div class="inline-flex items-center justify-center gap-2 max-w-full px-3.5 sm:px-4 py-1.5 rounded-full bg-[#1C1915]/82 border border-[#DFC38B]/50 backdrop-blur-md shadow-md shadow-black/10 mb-5 sm:mb-6">
       <span class="w-1.5 h-1.5 rounded-full bg-[#E8CC94] animate-pulse flex-shrink-0"></span>
-      <span class="text-[9px] min-[380px]:text-[9.5px] sm:text-[11px] uppercase tracking-[0.14em] min-[380px]:tracking-[0.18em] sm:tracking-[0.25em] font-sans font-semibold text-[#FAF6EE] whitespace-nowrap">
+      <span class="text-[9.5px] sm:text-[11px] uppercase tracking-[0.14em] sm:tracking-[0.25em] font-sans font-semibold text-[#FAF6EE] leading-tight">
         Architectural Design &bull; Turnkey Execution
       </span>
     </div>
 
-    <h1 class="font-serif text-[34px] min-[380px]:text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white leading-[1.06] max-w-4xl drop-shadow-[0_2px_20px_rgba(22,18,13,0.48)]">
+    <h1 class="font-serif text-[34px] min-[390px]:text-[40px] sm:text-6xl md:text-7xl font-bold tracking-tight text-white leading-[1.06] max-w-4xl drop-shadow-[0_2px_20px_rgba(22,18,13,0.48)]">
       Interiors Designed for <span class="text-[#F5DDA4] italic font-serif">Distinction.</span>
     </h1>
 
-    <p class="mt-4 sm:mt-5 text-sm sm:text-xl text-[#FCF9F2] max-w-xl sm:max-w-2xl font-normal leading-relaxed drop-shadow-[0_1px_14px_rgba(20,16,12,0.55)] px-1">
+    <p class="mt-3.5 sm:mt-5 text-[15px] sm:text-xl text-[#FCF9F2] max-w-xl sm:max-w-2xl font-normal leading-relaxed drop-shadow-[0_1px_14px_rgba(20,16,12,0.55)] px-1">
       Bespoke architectural spaces crafted for leaders and practices of stature.
     </p>
 
-    <!-- Minimal Dual CTAs -->
-    <div class="mt-6 sm:mt-8 w-full max-w-[280px] sm:max-w-none flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4">
+    <!-- Minimal Dual CTAs (46px+ Touch Targets) -->
+    <div class="mt-6 sm:mt-8 w-full max-w-[320px] sm:max-w-none flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4">
       <button (click)="consultationService.openModal()"
-              class="w-full sm:w-auto px-7 sm:px-8 py-3.5 sm:py-4 rounded-sm bg-[#C6A66B] text-[#171715] font-bold text-xs tracking-widest uppercase hover:bg-[#D4B982] transition-all duration-300 shadow-xl shadow-black/20 hover:scale-[1.02] cursor-pointer text-center">
+              class="w-full sm:w-auto min-h-[46px] px-7 sm:px-8 py-3.5 sm:py-4 rounded-sm bg-[#C6A66B] text-[#171715] font-bold text-xs tracking-widest uppercase hover:bg-[#D4B982] transition-all duration-300 shadow-xl shadow-black/20 hover:scale-[1.02] cursor-pointer text-center">
         Book a Consultation
       </button>
 
       <a href="#sectors" 
-         class="w-full sm:w-auto px-7 sm:px-8 py-3.5 sm:py-4 rounded-sm bg-[#1C1915]/78 border border-[#DFC38B]/55 text-[#FCFBF8] font-semibold text-xs tracking-widest uppercase hover:bg-[#2A251F] hover:border-[#E8CC94] transition-all duration-300 backdrop-blur-md shadow-lg shadow-black/15 text-center">
+         class="w-full sm:w-auto min-h-[46px] px-7 sm:px-8 py-3.5 sm:py-4 rounded-sm bg-[#1C1915]/80 border border-[#DFC38B]/55 text-[#FCFBF8] font-semibold text-xs tracking-widest uppercase hover:bg-[#2A251F] hover:border-[#E8CC94] transition-all duration-300 backdrop-blur-md shadow-lg shadow-black/15 flex items-center justify-center text-center">
         Explore Sectors
       </a>
     </div>
 
     <!-- Restrained Minimal Line -->
     <div class="mt-6 sm:mt-7 pt-4 border-t border-white/30 w-full max-w-xs sm:max-w-lg text-center">
-      <span class="text-[9.5px] sm:text-[11px] tracking-[0.14em] sm:tracking-[0.25em] uppercase text-white/95 font-sans font-medium drop-shadow-[0_1px_10px_rgba(18,15,11,0.65)]">
+      <span class="text-[10px] sm:text-[11px] tracking-[0.14em] sm:tracking-[0.25em] uppercase text-white/95 font-sans font-medium drop-shadow-[0_1px_10px_rgba(18,15,11,0.65)]">
         Commercial &bull; Clinical &bull; Legal &bull; Residential
       </span>
     </div>
@@ -51,35 +51,35 @@
 </section>
 
 <!-- EDITORIAL PHILOSOPHY: BRIGHT GALLERY FRAMING & REFINED PILLAR CARDS -->
-<section class="py-16 sm:py-24 lg:py-32 bg-[#FCFBF8] text-[#221F1A] relative overflow-hidden">
+<section class="py-12 sm:py-20 lg:py-28 bg-[#FCFBF8] text-[#221F1A] relative overflow-hidden">
   <!-- Subtle Warm Daylight Accent -->
   <div class="pointer-events-none absolute -top-24 right-0 w-[520px] h-[520px] rounded-full bg-[radial-gradient(circle,rgba(244,239,230,0.85)_0%,transparent_70%)]"></div>
 
   <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 sm:gap-12 lg:gap-16 items-center">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-center">
       <!-- Left: Framed Architectural Photograph (Original Image Preserved & Unobstructed) -->
       <div class="lg:col-span-6 relative">
-        <!-- Subtle Offset Gallery Mat Frame (Tablet & Desktop) -->
-        <div class="hidden sm:block absolute -inset-3 rounded-sm border border-[#E4DAC8] bg-[#F6F1E7]/70 -z-10 pointer-events-none"></div>
+        <!-- Subtle Offset Gallery Mat Frame (Visible on Mobile, Tablet & Desktop) -->
+        <div class="absolute -inset-1.5 sm:-inset-3 rounded-sm border border-[#E4DAC8] bg-[#F6F1E7]/70 -z-10 pointer-events-none"></div>
 
         <div class="relative overflow-hidden rounded-sm bg-white border border-[#DCD2C0] shadow-[0_20px_48px_-18px_rgba(34,31,26,0.18)] group">
           <div class="overflow-hidden bg-[#EAE3D7]">
             <img src="/images/Home/Design_philosophy_img.jpg" 
                  alt="Warm architectural woodwork and brass detailing" 
-                 class="w-full h-[300px] sm:h-[420px] lg:h-[470px] object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" />
+                 class="w-full h-[260px] min-[400px]:h-[300px] sm:h-[400px] lg:h-[470px] object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" />
           </div>
 
           <!-- Clean Architectural Specification Footer (Leaves Photograph 100% Unobstructed) -->
-          <div class="px-4 sm:px-6 py-3.5 sm:py-4 bg-[#FAF6EE] border-t border-[#E4DAC8] flex items-center justify-between gap-4">
+          <div class="px-4 sm:px-6 py-3.5 sm:py-4 bg-[#FAF6EE] border-t border-[#E4DAC8] flex items-center justify-between gap-3 sm:gap-4">
             <div class="border-l-2 border-[#B8924E] pl-3 sm:pl-3.5">
-              <span class="text-[10px] uppercase tracking-[0.22em] text-[#8C6D36] font-semibold block">
+              <span class="text-[10px] uppercase tracking-[0.2em] text-[#8C6D36] font-semibold block">
                 Craftsmanship Standard
               </span>
               <span class="text-xs sm:text-sm font-serif font-medium text-[#221F1A] block mt-0.5">
                 American walnut slatting &bull; Brushed champagne brass accents
               </span>
             </div>
-            <span class="hidden sm:inline-flex w-8 h-8 rounded-full bg-white border border-[#DFD4C1] items-center justify-center text-[#9E7B42] flex-shrink-0">
+            <span class="inline-flex w-8 h-8 rounded-full bg-white border border-[#DFD4C1] items-center justify-center text-[#9E7B42] flex-shrink-0">
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 13l4 4L19 7"/>
               </svg>
@@ -166,13 +166,13 @@
 </section>
 
 <!-- SECTORS WE SERVE: BRIGHT EDITORIAL GALLERY & REFINED PHOTOGRAPHIC CARDS -->
-<section id="sectors" class="py-16 sm:py-24 lg:py-32 bg-[#F4EFE6] text-[#24211C] border-y border-[#E2D9C8] relative overflow-hidden">
+<section id="sectors" class="py-12 sm:py-20 lg:py-28 bg-[#F4EFE6] text-[#24211C] border-y border-[#E2D9C8] relative overflow-hidden">
   <!-- Subtle Warm Ambient Daylight Glow -->
   <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_75%_50%_at_50%_0%,rgba(255,252,245,0.85)_0%,transparent_70%)]"></div>
 
   <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <!-- Editorial Split Header (Matches Upper Hero Refinement) -->
-    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 sm:gap-8 pb-10 sm:pb-12 mb-10 sm:mb-14 border-b border-[#DED4C3]">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 sm:gap-8 pb-7 sm:pb-10 mb-8 sm:mb-12 border-b border-[#DED4C3]">
       <div class="max-w-2xl">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/85 border border-[#C6A66B]/45 shadow-xs backdrop-blur-sm mb-4 sm:mb-5">
           <span class="w-1.5 h-1.5 rounded-full bg-[#B8924E]"></span>
@@ -198,7 +198,7 @@
       
       <!-- Card 1: Healthcare & Clinics -->
       <a routerLink="/sectors/healthcare-clinics" 
-         class="group relative rounded-sm bg-[#EAE3D7] border border-[#DCD2C0] hover:border-[#C6A66B] overflow-hidden block h-[360px] sm:h-[400px] lg:h-[430px] flex flex-col justify-between p-5 sm:p-7 shadow-[0_14px_34px_-14px_rgba(34,31,26,0.16)] hover:shadow-[0_24px_48px_-14px_rgba(34,31,26,0.26)] transition-all duration-500 hover:-translate-y-1">
+         class="group relative rounded-sm bg-[#EAE3D7] border border-[#DCD2C0] hover:border-[#C6A66B] overflow-hidden block h-[300px] min-[400px]:h-[330px] sm:h-[380px] lg:h-[430px] flex flex-col justify-between p-5 sm:p-7 shadow-[0_14px_34px_-14px_rgba(34,31,26,0.16)] hover:shadow-[0_24px_48px_-14px_rgba(34,31,26,0.26)] transition-all duration-500 hover:-translate-y-1">
         <div class="absolute inset-0 z-0 overflow-hidden">
           <img src="/images/Home/Healthcare1.jpg" 
                alt="Healthcare & Clinics" 
@@ -233,7 +233,7 @@
 
       <!-- Card 2: Advocates & Law Offices -->
       <a routerLink="/sectors/law-offices" 
-         class="group relative rounded-sm bg-[#EAE3D7] border border-[#DCD2C0] hover:border-[#C6A66B] overflow-hidden block h-[360px] sm:h-[400px] lg:h-[430px] flex flex-col justify-between p-5 sm:p-7 shadow-[0_14px_34px_-14px_rgba(34,31,26,0.16)] hover:shadow-[0_24px_48px_-14px_rgba(34,31,26,0.26)] transition-all duration-500 hover:-translate-y-1">
+         class="group relative rounded-sm bg-[#EAE3D7] border border-[#DCD2C0] hover:border-[#C6A66B] overflow-hidden block h-[300px] min-[400px]:h-[330px] sm:h-[380px] lg:h-[430px] flex flex-col justify-between p-5 sm:p-7 shadow-[0_14px_34px_-14px_rgba(34,31,26,0.16)] hover:shadow-[0_24px_48px_-14px_rgba(34,31,26,0.26)] transition-all duration-500 hover:-translate-y-1">
         <div class="absolute inset-0 z-0 overflow-hidden">
           <img src="/images/Home/law-office1.jpg" 
                alt="Advocates & Law Offices" 
@@ -267,7 +267,7 @@
 
       <!-- Card 3: CA & Financial Offices -->
       <a routerLink="/sectors/ca-financial-offices" 
-         class="group relative rounded-sm bg-[#EAE3D7] border border-[#DCD2C0] hover:border-[#C6A66B] overflow-hidden block h-[360px] sm:h-[400px] lg:h-[430px] flex flex-col justify-between p-5 sm:p-7 shadow-[0_14px_34px_-14px_rgba(34,31,26,0.16)] hover:shadow-[0_24px_48px_-14px_rgba(34,31,26,0.26)] transition-all duration-500 hover:-translate-y-1">
+         class="group relative rounded-sm bg-[#EAE3D7] border border-[#DCD2C0] hover:border-[#C6A66B] overflow-hidden block h-[300px] min-[400px]:h-[330px] sm:h-[380px] lg:h-[430px] flex flex-col justify-between p-5 sm:p-7 shadow-[0_14px_34px_-14px_rgba(34,31,26,0.16)] hover:shadow-[0_24px_48px_-14px_rgba(34,31,26,0.26)] transition-all duration-500 hover:-translate-y-1">
         <div class="absolute inset-0 z-0 overflow-hidden">
           <img src="/images/Home/ca_img.jpg" 
                alt="CA & Financial Offices" 
@@ -301,7 +301,7 @@
 
       <!-- Card 4: Hotels & Hospitality -->
       <a routerLink="/sectors/hotels-hospitality" 
-         class="group relative rounded-sm bg-[#EAE3D7] border border-[#DCD2C0] hover:border-[#C6A66B] overflow-hidden block h-[360px] sm:h-[400px] lg:h-[430px] flex flex-col justify-between p-5 sm:p-7 shadow-[0_14px_34px_-14px_rgba(34,31,26,0.16)] hover:shadow-[0_24px_48px_-14px_rgba(34,31,26,0.26)] transition-all duration-500 hover:-translate-y-1">
+         class="group relative rounded-sm bg-[#EAE3D7] border border-[#DCD2C0] hover:border-[#C6A66B] overflow-hidden block h-[300px] min-[400px]:h-[330px] sm:h-[380px] lg:h-[430px] flex flex-col justify-between p-5 sm:p-7 shadow-[0_14px_34px_-14px_rgba(34,31,26,0.16)] hover:shadow-[0_24px_48px_-14px_rgba(34,31,26,0.26)] transition-all duration-500 hover:-translate-y-1">
         <div class="absolute inset-0 z-0 overflow-hidden">
           <img src="/images/Home/hotels_img.jpg" 
                alt="Hotels & Hospitality" 
@@ -335,7 +335,7 @@
 
       <!-- Card 5: Luxury Villas & Residences -->
       <a routerLink="/sectors/luxury-villas" 
-         class="group relative rounded-sm bg-[#EAE3D7] border border-[#DCD2C0] hover:border-[#C6A66B] overflow-hidden block h-[360px] sm:h-[400px] lg:h-[430px] flex flex-col justify-between p-5 sm:p-7 shadow-[0_14px_34px_-14px_rgba(34,31,26,0.16)] hover:shadow-[0_24px_48px_-14px_rgba(34,31,26,0.26)] transition-all duration-500 hover:-translate-y-1">
+         class="group relative rounded-sm bg-[#EAE3D7] border border-[#DCD2C0] hover:border-[#C6A66B] overflow-hidden block h-[300px] min-[400px]:h-[330px] sm:h-[380px] lg:h-[430px] flex flex-col justify-between p-5 sm:p-7 shadow-[0_14px_34px_-14px_rgba(34,31,26,0.16)] hover:shadow-[0_24px_48px_-14px_rgba(34,31,26,0.26)] transition-all duration-500 hover:-translate-y-1">
         <div class="absolute inset-0 z-0 overflow-hidden">
           <img src="/images/Home/villas_img.jpg" 
                alt="Luxury Villas & Residences" 
@@ -369,7 +369,7 @@
 
       <!-- Card 6: Corporate Workspaces -->
       <a routerLink="/sectors/corporate-workspaces" 
-         class="group relative rounded-sm bg-[#EAE3D7] border border-[#DCD2C0] hover:border-[#C6A66B] overflow-hidden block h-[360px] sm:h-[400px] lg:h-[430px] flex flex-col justify-between p-5 sm:p-7 shadow-[0_14px_34px_-14px_rgba(34,31,26,0.16)] hover:shadow-[0_24px_48px_-14px_rgba(34,31,26,0.26)] transition-all duration-500 hover:-translate-y-1">
+         class="group relative rounded-sm bg-[#EAE3D7] border border-[#DCD2C0] hover:border-[#C6A66B] overflow-hidden block h-[300px] min-[400px]:h-[330px] sm:h-[380px] lg:h-[430px] flex flex-col justify-between p-5 sm:p-7 shadow-[0_14px_34px_-14px_rgba(34,31,26,0.16)] hover:shadow-[0_24px_48px_-14px_rgba(34,31,26,0.26)] transition-all duration-500 hover:-translate-y-1">
         <div class="absolute inset-0 z-0 overflow-hidden">
           <img src="/images/Home/corporate_img.jpg" 
                alt="Corporate Workspaces" 
@@ -437,26 +437,26 @@
         </div>
       </div>
 
-      <!-- Connected Horizontal 4-Stage Workflow Strip (Tablet & Desktop) -->
-      <div class="hidden sm:grid sm:grid-cols-4 gap-3 mt-5 pt-4 border-t border-[#ECE4D4]">
-        <div class="flex items-center gap-2.5 text-[11px] text-[#3F382E]">
+      <!-- Connected 4-Stage Workflow Strip (100% Visible on Mobile, Tablet & Desktop) -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3 mt-5 pt-4 border-t border-[#ECE4D4]">
+        <div class="flex items-center gap-2 sm:gap-2.5 text-[10.5px] sm:text-[11px] text-[#3F382E] bg-[#F7F3EB] sm:bg-transparent px-2.5 py-2 sm:p-0 rounded-sm border border-[#E6DCC9] sm:border-0">
           <span class="w-5 h-5 rounded-full bg-[#221F1A] text-[#F2D9A6] font-mono text-[10px] font-bold flex items-center justify-center shrink-0">01</span>
-          <span class="font-semibold tracking-wide">Spatial Blueprint</span>
-          <span class="ml-auto text-[#C6A66B]">&rarr;</span>
+          <span class="font-semibold tracking-wide truncate">Spatial Blueprint</span>
+          <span class="hidden sm:inline ml-auto text-[#C6A66B]">&rarr;</span>
         </div>
-        <div class="flex items-center gap-2.5 text-[11px] text-[#4E463B]">
+        <div class="flex items-center gap-2 sm:gap-2.5 text-[10.5px] sm:text-[11px] text-[#4E463B] bg-[#F7F3EB] sm:bg-transparent px-2.5 py-2 sm:p-0 rounded-sm border border-[#E6DCC9] sm:border-0">
           <span class="w-5 h-5 rounded-full bg-[#F5EFE3] border border-[#D8C9B0] text-[#7A6032] font-mono text-[10px] font-bold flex items-center justify-center shrink-0">02</span>
-          <span class="font-semibold tracking-wide">Artisanal Millwork</span>
-          <span class="ml-auto text-[#C6A66B]">&rarr;</span>
+          <span class="font-semibold tracking-wide truncate">Artisanal Millwork</span>
+          <span class="hidden sm:inline ml-auto text-[#C6A66B]">&rarr;</span>
         </div>
-        <div class="flex items-center gap-2.5 text-[11px] text-[#4E463B]">
+        <div class="flex items-center gap-2 sm:gap-2.5 text-[10.5px] sm:text-[11px] text-[#4E463B] bg-[#F7F3EB] sm:bg-transparent px-2.5 py-2 sm:p-0 rounded-sm border border-[#E6DCC9] sm:border-0">
           <span class="w-5 h-5 rounded-full bg-[#F5EFE3] border border-[#D8C9B0] text-[#7A6032] font-mono text-[10px] font-bold flex items-center justify-center shrink-0">03</span>
-          <span class="font-semibold tracking-wide">Lighting Scenes</span>
-          <span class="ml-auto text-[#C6A66B]">&rarr;</span>
+          <span class="font-semibold tracking-wide truncate">Lighting Scenes</span>
+          <span class="hidden sm:inline ml-auto text-[#C6A66B]">&rarr;</span>
         </div>
-        <div class="flex items-center gap-2.5 text-[11px] text-[#221F1A]">
+        <div class="flex items-center gap-2 sm:gap-2.5 text-[10.5px] sm:text-[11px] text-[#221F1A] bg-[#F5EFE2] sm:bg-transparent px-2.5 py-2 sm:p-0 rounded-sm border border-[#D8C6A3] sm:border-0">
           <span class="w-5 h-5 rounded-full bg-[#C6A66B] text-[#1D1914] font-mono text-[10px] font-bold flex items-center justify-center shrink-0">04</span>
-          <span class="font-semibold tracking-wide">Turnkey Handover</span>
+          <span class="font-semibold tracking-wide truncate">Turnkey Handover</span>
         </div>
       </div>
     </div>
@@ -572,9 +572,9 @@
 
       <!-- 04. TURNKEY EXECUTION (7-Column Warm Champagne-Sandstone Flagship Card — Serpentine Flip: Uncropped 4:5 Plate on Right) -->
       <article class="lg:col-span-7 group bg-gradient-to-br from-[#F6F0E4] via-[#EFE6D5] to-[#E9DEC8] text-[#221F1A] rounded-sm border border-[#C8AE7D] hover:border-[#A88446] shadow-[0_18px_42px_-18px_rgba(62,48,24,0.2)] hover:shadow-[0_24px_50px_-18px_rgba(62,48,24,0.28)] transition-all duration-500 overflow-hidden flex flex-col sm:flex-row-reverse items-stretch">
-        <!-- Exact 4:5 Uncropped Before/During/After Plate (Right on Tablet/Desktop, Top on Mobile) -->
-        <div class="p-3 bg-white/75 border-b sm:border-b-0 sm:border-l border-[#D8C6A3] flex items-center justify-center shrink-0">
-          <div class="relative aspect-[4/5] w-full sm:w-[224px] lg:w-[234px] overflow-hidden rounded-[2px] border border-[#D4C29F] bg-[#EAE2D3] shadow-xs">
+        <!-- Exact 4:5 Uncropped Before/During/After Plate (Right on Tablet/Desktop, Framed Top on Mobile) -->
+        <div class="p-3 sm:p-3 bg-white/75 border-b sm:border-b-0 sm:border-l border-[#D8C6A3] flex items-center justify-center shrink-0">
+          <div class="relative aspect-[4/5] w-full max-w-[260px] sm:max-w-none sm:w-[224px] lg:w-[234px] mx-auto overflow-hidden rounded-[2px] border border-[#D4C29F] bg-[#EAE2D3] shadow-xs">
             <img src="/images/Home/Turnkey-Execution.jpg"
                  alt="Before, During, and After transformation of a luxury turnkey interior execution"
                  class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out" />
@@ -600,18 +600,18 @@
             </p>
 
             <!-- Before -> During -> After Transformation Strip -->
-            <div class="mt-4 grid grid-cols-3 gap-2 pt-3 border-t border-[#D8C8AA] text-[10px] font-mono uppercase tracking-[0.13em]">
-              <div class="bg-white/80 px-2 py-1.5 rounded-sm border border-[#DDD0B8] text-[#544B3E] text-center font-medium">1. Bare Shell</div>
-              <div class="bg-white/80 px-2 py-1.5 rounded-sm border border-[#DDD0B8] text-[#544B3E] text-center font-medium">2. Site Build</div>
-              <div class="bg-[#221F1A] px-2 py-1.5 rounded-sm border border-[#221F1A] text-[#F5DFA9] text-center font-semibold">3. Handover</div>
+            <div class="mt-4 grid grid-cols-3 gap-1.5 sm:gap-2 pt-3 border-t border-[#D8C8AA] text-[9px] min-[390px]:text-[10px] font-mono uppercase tracking-[0.06em] sm:tracking-[0.13em]">
+              <div class="bg-white/80 px-1.5 sm:px-2 py-1.5 rounded-sm border border-[#DDD0B8] text-[#544B3E] text-center font-medium">1. Bare Shell</div>
+              <div class="bg-white/80 px-1.5 sm:px-2 py-1.5 rounded-sm border border-[#DDD0B8] text-[#544B3E] text-center font-medium">2. Site Build</div>
+              <div class="bg-[#221F1A] px-1.5 sm:px-2 py-1.5 rounded-sm border border-[#221F1A] text-[#F5DFA9] text-center font-semibold">3. Handover</div>
             </div>
           </div>
 
-          <div class="mt-4 pt-3 border-t border-[#D8C8AA] flex items-center justify-between gap-3">
+          <div class="mt-4 pt-3 border-t border-[#D8C8AA] flex flex-wrap items-center justify-between gap-2">
             <span class="text-[11px] font-medium text-[#544B3E]">Zero Middlemen &bull; Fixed Scope</span>
             <button type="button"
                     (click)="consultationService.openModal()"
-                    class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#7A5B25] hover:text-[#221F1A] transition-colors cursor-pointer">
+                    class="inline-flex items-center gap-1.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#7A5B25] hover:text-[#221F1A] transition-colors cursor-pointer">
               <span>Plan Turnkey</span>
               <span>&rarr;</span>
             </button>
@@ -624,13 +624,13 @@
 </section>
 
 <!-- PORTFOLIO: BRIGHT EDITORIAL MAGAZINE GRID (ORIGINAL PORTFOLIO IMAGES PRESERVED) -->
-<section class="py-16 sm:py-24 lg:py-32 bg-[#F4EFE6] text-[#24211C] border-y border-[#E2D9C8] relative overflow-hidden">
+<section class="py-12 sm:py-20 lg:py-28 bg-[#F4EFE6] text-[#24211C] border-y border-[#E2D9C8] relative overflow-hidden">
   <!-- Subtle Warm Ambient Daylight Glow -->
   <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_75%_50%_at_50%_0%,rgba(255,252,245,0.85)_0%,transparent_70%)]"></div>
 
   <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <!-- Responsive Editorial Header -->
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 sm:gap-8 pb-10 sm:pb-12 mb-10 sm:mb-14 border-b border-[#DED4C3]">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 sm:gap-8 pb-7 sm:pb-10 mb-8 sm:mb-12 border-b border-[#DED4C3]">
       <div class="max-w-2xl">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/85 border border-[#C6A66B]/45 shadow-xs backdrop-blur-sm mb-4 sm:mb-5">
           <span class="w-1.5 h-1.5 rounded-full bg-[#B8924E]"></span>
@@ -697,7 +697,7 @@
 </section>
 
 <!-- DESIGN DETAILS & CRAFTSMANSHIP: BESPOKE ATELIER MATERIAL LIBRARY (2x2 LOOKBOOK SPREAD) -->
-<section class="py-14 sm:py-20 lg:py-24 bg-[#FCFBF8] text-[#221F1A] relative overflow-hidden">
+<section class="py-12 sm:py-18 lg:py-24 bg-[#FCFBF8] text-[#221F1A] relative overflow-hidden">
   <!-- Soft Warm Sunlit Ambient Glow -->
   <div class="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 w-[820px] h-[360px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(244,239,230,0.85)_0%,transparent_72%)]"></div>
 
@@ -752,7 +752,7 @@
       <!-- Dossier 01: American Walnut -->
       <article class="group bg-white rounded-sm overflow-hidden border border-[#E2D8C5] hover:border-[#C6A66B] shadow-[0_14px_34px_-16px_rgba(34,31,26,0.14)] hover:shadow-[0_24px_48px_-16px_rgba(34,31,26,0.22)] transition-all duration-500 hover:-translate-y-0.5 flex flex-col sm:flex-row items-stretch">
         <!-- Flush Architectural Plate -->
-        <div class="relative w-full sm:w-[46%] h-64 sm:h-[268px] lg:h-[282px] overflow-hidden bg-[#EAE3D7] shrink-0">
+        <div class="relative w-full sm:w-[46%] h-56 sm:h-[268px] lg:h-[282px] overflow-hidden bg-[#EAE3D7] shrink-0">
           <img src="/images/Home/American-walnut.jpg"
                alt="Bespoke American Walnut joinery and dining table in a sunlit interior"
                class="w-full h-full object-cover object-[50%_62%] group-hover:scale-105 transition-transform duration-700 ease-out" />
@@ -797,7 +797,7 @@
       <!-- Dossier 02: Calacatta & Quartz -->
       <article class="group bg-white rounded-sm overflow-hidden border border-[#E2D8C5] hover:border-[#C6A66B] shadow-[0_14px_34px_-16px_rgba(34,31,26,0.14)] hover:shadow-[0_24px_48px_-16px_rgba(34,31,26,0.22)] transition-all duration-500 hover:-translate-y-0.5 flex flex-col sm:flex-row items-stretch">
         <!-- Flush Architectural Plate -->
-        <div class="relative w-full sm:w-[46%] h-64 sm:h-[268px] lg:h-[282px] overflow-hidden bg-[#EAE3D7] shrink-0">
+        <div class="relative w-full sm:w-[46%] h-56 sm:h-[268px] lg:h-[282px] overflow-hidden bg-[#EAE3D7] shrink-0">
           <img src="/images/Home/Calacatta-&amp;-Quartz.jpg"
                alt="Luminous veined Calacatta marble and quartz surface with warm under-cabinet illumination"
                class="w-full h-full object-cover object-[50%_64%] group-hover:scale-105 transition-transform duration-700 ease-out" />
@@ -842,7 +842,7 @@
       <!-- Dossier 03: Champagne Brass -->
       <article class="group bg-white rounded-sm overflow-hidden border border-[#E2D8C5] hover:border-[#C6A66B] shadow-[0_14px_34px_-16px_rgba(34,31,26,0.14)] hover:shadow-[0_24px_48px_-16px_rgba(34,31,26,0.22)] transition-all duration-500 hover:-translate-y-0.5 flex flex-col sm:flex-row items-stretch">
         <!-- Flush Architectural Plate -->
-        <div class="relative w-full sm:w-[46%] h-64 sm:h-[268px] lg:h-[282px] overflow-hidden bg-[#EAE3D7] shrink-0">
+        <div class="relative w-full sm:w-[46%] h-56 sm:h-[268px] lg:h-[282px] overflow-hidden bg-[#EAE3D7] shrink-0">
           <img src="/images/Home/Champagne-Brass.jpg"
                alt="Brushed champagne brass architectural framing, mirror trim, and bespoke fixtures"
                class="w-full h-full object-cover object-[22%_18%] scale-[1.12] group-hover:scale-[1.17] transition-transform duration-700 ease-out" />
@@ -887,7 +887,7 @@
       <!-- Dossier 04: Fluted Wall Panelling -->
       <article class="group bg-white rounded-sm overflow-hidden border border-[#E2D8C5] hover:border-[#C6A66B] shadow-[0_14px_34px_-16px_rgba(34,31,26,0.14)] hover:shadow-[0_24px_48px_-16px_rgba(34,31,26,0.22)] transition-all duration-500 hover:-translate-y-0.5 flex flex-col sm:flex-row items-stretch">
         <!-- Flush Architectural Plate -->
-        <div class="relative w-full sm:w-[46%] h-64 sm:h-[268px] lg:h-[282px] overflow-hidden bg-[#EAE3D7] shrink-0">
+        <div class="relative w-full sm:w-[46%] h-56 sm:h-[268px] lg:h-[282px] overflow-hidden bg-[#EAE3D7] shrink-0">
           <img src="/images/Home/Fluted-Wall-Panelling.jpg"
                alt="Warm acoustic fluted timber wall panelling with soft architectural cove lighting"
                class="w-full h-full object-cover object-[50%_54%] group-hover:scale-105 transition-transform duration-700 ease-out" />
